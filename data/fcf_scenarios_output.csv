@@ -1,0 +1,16 @@
+scenario,year,revenue,operating_margin,operating_income,fcf,fcf_reported,fcf_margin
+Upside: ads and pricing compound,2026,51100.0,0.315,16096.5,9200.0,12000.0,0.18
+Upside: ads and pricing compound,2027,57743.0,0.34,19632.62,14135.486,14135.486,0.245
+Upside: ads and pricing compound,2028,64672.16,0.36,23281.978,16763.024,16763.024,0.259
+Upside: ads and pricing compound,2029,71786.098,0.375,26919.787,19382.246,19382.246,0.27
+Upside: ads and pricing compound,2030,78964.707,0.385,30401.412,21889.017,21889.017,0.277
+Base: guidance trend continues,2026,51100.0,0.315,16096.5,9200.0,12000.0,0.18
+Base: guidance trend continues,2027,56721.0,0.33,18717.93,12728.192,12728.192,0.224
+Base: guidance trend continues,2028,62393.1,0.345,21525.62,14637.421,14637.421,0.235
+Base: guidance trend continues,2029,68008.479,0.355,24143.01,16417.247,16417.247,0.241
+Base: guidance trend continues,2030,73449.157,0.365,26808.942,18230.081,18230.081,0.248
+"Downside: growth stalls, content and sports costs rise",2026,51100.0,0.315,16096.5,9200.0,12000.0,0.18
+"Downside: growth stalls, content and sports costs rise",2027,54677.0,0.315,17223.255,10333.953,10333.953,0.189
+"Downside: growth stalls, content and sports costs rise",2028,57957.62,0.315,18256.65,10953.99,10953.99,0.189
+"Downside: growth stalls, content and sports costs rise",2029,60855.501,0.32,19473.76,11684.256,11684.256,0.192
+"Downside: growth stalls, content and sports costs rise",2030,63898.276,0.32,20447.448,12268.469,12268.469,0.192
