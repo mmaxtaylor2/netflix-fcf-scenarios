@@ -1,8 +1,6 @@
 # Netflix Free Cash Flow Scenarios
 
-**Skills:** Python (pandas) · SEC XBRL API · free cash flow analysis · scenario forecasting
-
-**Keywords:** Free cash flow · Financial forecasting · Scenario analysis · SEC filings · Long-range planning
+**Skills:** Python (pandas) · SEC XBRL API · free cash flow analysis · scenario forecasting · financial forecasting · SEC filings
 
 I rebuilt Netflix's free cash flow from its 10-K filings, took the one-time Warner Bros. termination fee out of 2026, and projected three scenarios through 2030.
 
